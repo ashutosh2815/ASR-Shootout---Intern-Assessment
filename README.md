@@ -34,7 +34,6 @@ Vahan AI/
 │   └── Yelahanka2.mpeg
 ├── ASR Notebooks/
 │   ├── asr_Assembly_AI.ipynb          # Assembly AI transcription
-│   ├── asr_Cohere_Transcribe_AI.ipynb # Cohere Transcribe AI transcription
 │   ├── asr_Deepgram.ipynb             # Deepgram transcription
 │   ├── asr_Sarvam_AI.ipynb            # Sarvam AI transcription
 │   └── asr_Wishper_AI.ipynb           # OpenAI Whisper transcription
@@ -47,7 +46,6 @@ Vahan AI/
 2. **OpenAI Whisper** - Open-source speech recognition model
 3. **Sarvam AI** - Indian language-focused ASR
 4. **Assembly AI** - Comprehensive speech AI platform
-5. **Cohere Transcribe AI** - Cohere's transcription service
 
 ## Evaluation Metrics
 
